@@ -1,0 +1,639 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A1000012C00000000000001 /* LokinApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2000012C00000000000001 /* LokinApp.swift */; };
+		0A1000022C00000000000001 /* FocusEngineManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2000022C00000000000001 /* FocusEngineManager.swift */; };
+		0A1000032C00000000000001 /* FocusInterfaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2000032C00000000000001 /* FocusInterfaceView.swift */; };
+		0A1000042C00000000000001 /* FocusShortcutsHook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2000042C00000000000001 /* FocusShortcutsHook.swift */; };
+		0A1000062C00000000000001 /* LokinTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A20000A2C00000000000001 /* LokinTests.swift */; };
+		0A1000072C00000000000001 /* FocusActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A20000B2C00000000000001 /* FocusActivityAttributes.swift */; };
+		0A1000082C00000000000001 /* DefaultAudio in Resources */ = {isa = PBXBuildFile; fileRef = 0A20000C2C00000000000001 /* DefaultAudio */; };
+		0A1100012C00000000000001 /* LokinWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2100012C00000000000001 /* LokinWidget.swift */; };
+		0A1100022C00000000000001 /* LokinWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 0A2100042C00000000000001 /* LokinWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		0A1100032C00000000000001 /* FocusActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A20000B2C00000000000001 /* FocusActivityAttributes.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0A3000012C00000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0A9000012C00000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0A4000012C00000000000001;
+			remoteInfo = Lokin;
+		};
+		0A3100012C00000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0A9000012C00000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0A4100012C00000000000001;
+			remoteInfo = LokinWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		0A8200012C00000000000001 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				0A1100022C00000000000001 /* LokinWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0A2000012C00000000000001 /* LokinApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LokinApp.swift; sourceTree = "<group>"; };
+		0A2000022C00000000000001 /* FocusEngineManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusEngineManager.swift; sourceTree = "<group>"; };
+		0A2000032C00000000000001 /* FocusInterfaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusInterfaceView.swift; sourceTree = "<group>"; };
+		0A2000042C00000000000001 /* FocusShortcutsHook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusShortcutsHook.swift; sourceTree = "<group>"; };
+		0A2000052C00000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0A2000062C00000000000001 /* Lokin.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Lokin.entitlements; sourceTree = "<group>"; };
+		0A2000072C00000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0A2000082C00000000000001 /* Lokin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Lokin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0A2000092C00000000000001 /* LokinTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LokinTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0A20000A2C00000000000001 /* LokinTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LokinTests.swift; sourceTree = "<group>"; };
+		0A20000B2C00000000000001 /* FocusActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusActivityAttributes.swift; sourceTree = "<group>"; };
+		0A20000C2C00000000000001 /* DefaultAudio */ = {isa = PBXFileReference; lastKnownFileType = folder; path = DefaultAudio; sourceTree = "<group>"; };
+		0A2100012C00000000000001 /* LokinWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LokinWidget.swift; sourceTree = "<group>"; };
+		0A2100022C00000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0A2100032C00000000000001 /* LokinWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LokinWidget.entitlements; sourceTree = "<group>"; };
+		0A2100042C00000000000001 /* LokinWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LokinWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0A5000012C00000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0A5000022C00000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0A5100012C00000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A6000012C00000000000001 = {
+			isa = PBXGroup;
+			children = (
+				0A6000022C00000000000001 /* Lokin */,
+				0A6100012C00000000000001 /* LokinWidget */,
+				0A6000032C00000000000001 /* LokinTests */,
+				0A6000042C00000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0A6000022C00000000000001 /* Lokin */ = {
+			isa = PBXGroup;
+			children = (
+				0A2000012C00000000000001 /* LokinApp.swift */,
+				0A2000022C00000000000001 /* FocusEngineManager.swift */,
+				0A20000B2C00000000000001 /* FocusActivityAttributes.swift */,
+				0A2000032C00000000000001 /* FocusInterfaceView.swift */,
+				0A2000042C00000000000001 /* FocusShortcutsHook.swift */,
+				0A2000052C00000000000001 /* Info.plist */,
+				0A2000062C00000000000001 /* Lokin.entitlements */,
+				0A2000072C00000000000001 /* Assets.xcassets */,
+				0A20000C2C00000000000001 /* DefaultAudio */,
+			);
+			path = Lokin;
+			sourceTree = "<group>";
+		};
+		0A6000032C00000000000001 /* LokinTests */ = {
+			isa = PBXGroup;
+			children = (
+				0A20000A2C00000000000001 /* LokinTests.swift */,
+			);
+			path = LokinTests;
+			sourceTree = "<group>";
+		};
+		0A6000042C00000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0A2000082C00000000000001 /* Lokin.app */,
+				0A2000092C00000000000001 /* LokinTests.xctest */,
+				0A2100042C00000000000001 /* LokinWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0A6100012C00000000000001 /* LokinWidget */ = {
+			isa = PBXGroup;
+			children = (
+				0A2100012C00000000000001 /* LokinWidget.swift */,
+				0A2100022C00000000000001 /* Info.plist */,
+				0A2100032C00000000000001 /* LokinWidget.entitlements */,
+			);
+			path = LokinWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0A4000012C00000000000001 /* Lokin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A7000022C00000000000001 /* Build configuration list for PBXNativeTarget "Lokin" */;
+			buildPhases = (
+				0A8000012C00000000000001 /* Sources */,
+				0A5000012C00000000000001 /* Frameworks */,
+				0A8000022C00000000000001 /* Resources */,
+				0A8200012C00000000000001 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0A3100022C00000000000001 /* PBXTargetDependency */,
+			);
+			name = Lokin;
+			productName = Lokin;
+			productReference = 0A2000082C00000000000001 /* Lokin.app */;
+			productType = "com.apple.product-type.application";
+		};
+		0A4000022C00000000000001 /* LokinTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A7000052C00000000000001 /* Build configuration list for PBXNativeTarget "LokinTests" */;
+			buildPhases = (
+				0A8000032C00000000000001 /* Sources */,
+				0A5000022C00000000000001 /* Frameworks */,
+				0A8000042C00000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0A3000022C00000000000001 /* PBXTargetDependency */,
+			);
+			name = LokinTests;
+			productName = LokinTests;
+			productReference = 0A2000092C00000000000001 /* LokinTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		0A4100012C00000000000001 /* LokinWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A7100032C00000000000001 /* Build configuration list for PBXNativeTarget "LokinWidget" */;
+			buildPhases = (
+				0A8100012C00000000000001 /* Sources */,
+				0A5100012C00000000000001 /* Frameworks */,
+				0A8100022C00000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LokinWidget;
+			productName = LokinWidget;
+			productReference = 0A2100042C00000000000001 /* LokinWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0A9000012C00000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					0A4000012C00000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					0A4000022C00000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 0A4000012C00000000000001;
+					};
+					0A4100012C00000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 0A7000012C00000000000001 /* Build configuration list for PBXProject "Lokin" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0A6000012C00000000000001;
+			productRefGroup = 0A6000042C00000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0A4000012C00000000000001 /* Lokin */,
+				0A4100012C00000000000001 /* LokinWidget */,
+				0A4000022C00000000000001 /* LokinTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0A8000022C00000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A1000082C00000000000001 /* DefaultAudio in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0A8000042C00000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0A8100022C00000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0A8000012C00000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A1000012C00000000000001 /* LokinApp.swift in Sources */,
+				0A1000022C00000000000001 /* FocusEngineManager.swift in Sources */,
+				0A1000072C00000000000001 /* FocusActivityAttributes.swift in Sources */,
+				0A1000032C00000000000001 /* FocusInterfaceView.swift in Sources */,
+				0A1000042C00000000000001 /* FocusShortcutsHook.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0A8000032C00000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A1000062C00000000000001 /* LokinTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0A8100012C00000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A1100012C00000000000001 /* LokinWidget.swift in Sources */,
+				0A1100032C00000000000001 /* FocusActivityAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0A3000022C00000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0A4000012C00000000000001 /* Lokin */;
+			targetProxy = 0A3000012C00000000000001 /* PBXContainerItemProxy */;
+		};
+		0A3100022C00000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0A4100012C00000000000001 /* LokinWidget */;
+			targetProxy = 0A3100012C00000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0A7000032C00000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Lokin/Lokin.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 4GX568A7PV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Lokin/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Lokin;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.suhalshetty.lokin;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0A7000042C00000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Lokin/Lokin.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 4GX568A7PV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Lokin/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Lokin;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.suhalshetty.lokin;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		0A7000062C00000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		0A7000072C00000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0A7000082C00000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.suhalshetty.lokin.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Lokin.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Lokin";
+			};
+			name = Debug;
+		};
+		0A7000092C00000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.suhalshetty.lokin.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Lokin.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Lokin";
+			};
+			name = Release;
+		};
+		0A7100012C00000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = LokinWidget/LokinWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4GX568A7PV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LokinWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Lokin Widget";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.suhalshetty.lokin.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0A7100022C00000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = LokinWidget/LokinWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4GX568A7PV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LokinWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Lokin Widget";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.suhalshetty.lokin.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0A7000012C00000000000001 /* Build configuration list for PBXProject "Lokin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A7000062C00000000000001 /* Debug */,
+				0A7000072C00000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0A7000022C00000000000001 /* Build configuration list for PBXNativeTarget "Lokin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A7000032C00000000000001 /* Debug */,
+				0A7000042C00000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0A7000052C00000000000001 /* Build configuration list for PBXNativeTarget "LokinTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A7000082C00000000000001 /* Debug */,
+				0A7000092C00000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0A7100032C00000000000001 /* Build configuration list for PBXNativeTarget "LokinWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A7100012C00000000000001 /* Debug */,
+				0A7100022C00000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0A9000012C00000000000001 /* Project object */;
+}
